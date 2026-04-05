@@ -20,8 +20,7 @@ npm start
 ## CodeSandbox
 
 1. Tạo sandbox **Create React App** hoặc import từ GitHub / upload folder này.
-2. Trong **Environment variables** của sandbox frontend, thêm:
-   - `REACT_APP_API_URL` = URL preview của sandbox **backend** (ví dụ `https://xxxx.csb.app` hoặc port backend CSB chỉ định).
+2. Backend hiện tại (ví dụ): `https://xvhm4r-3001.csb.app` — trong **Environment variables** của sandbox frontend đặt `REACT_APP_API_URL` bằng URL đó (file `.env` trong repo cũng đã gán sẵn).
 3. **Không** thêm `/` ở cuối URL.
 4. Restart / rebuild sandbox sau khi đổi biến môi trường.
 
